@@ -1,0 +1,44 @@
+[
+    {
+        "nota": 6,
+        "id_student": 201,
+        "student_name": "Alex",
+        "id_disciplina": 301,
+        "subject_name": "Matematica"
+    },
+    {
+        "nota": 6,
+        "id_student": 201,
+        "student_name": "Alex",
+        "id_disciplina": 302,
+        "subject_name": "Info"
+    },
+    {
+        "nota": 3,
+        "id_student": 202,
+        "student_name": "Maria",
+        "id_disciplina": 301,
+        "subject_name": "Matematica"
+    },
+    {
+        "nota": 7,
+        "id_student": 202,
+        "student_name": "Maria",
+        "id_disciplina": 302,
+        "subject_name": "Info"
+    },
+    {
+        "nota": 7,
+        "id_student": 203,
+        "student_name": "George",
+        "id_disciplina": 301,
+        "subject_name": "Matematica"
+    },
+    {
+        "nota": 8,
+        "id_student": 203,
+        "student_name": "George",
+        "id_disciplina": 302,
+        "subject_name": "Info"
+    }
+]

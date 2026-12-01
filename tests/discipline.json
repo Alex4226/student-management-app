@@ -1,0 +1,12 @@
+[
+    {
+        "id_disciplina": 301,
+        "nume": "Matematica",
+        "profesor": "Popescu"
+    },
+    {
+        "id_disciplina": 302,
+        "nume": "Info",
+        "profesor": "Ionescu"
+    }
+]
